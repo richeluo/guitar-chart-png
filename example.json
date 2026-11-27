@@ -1,0 +1,33 @@
+{
+  "title": "Example Song — Original Practice Tune",
+  "subtitle": "Key of G · 4/4 · Capo 2 plays in A · standard tuning · 6 open chords, no barres",
+  "output": "example-chart.png",
+  "chords": [
+    {"name": "G",  "fingering": "320003", "fingers": {"0": 2, "1": 1, "5": 3}, "barres": []},
+    {"name": "C",  "fingering": "x32010", "fingers": {"1": 3, "2": 2, "4": 1}, "barres": []},
+    {"name": "Am", "fingering": "x02210", "fingers": {"2": 2, "3": 3, "4": 1}, "barres": []},
+    {"name": "D",  "fingering": "xx0232", "fingers": {"3": 1, "4": 3, "5": 2}, "barres": []},
+    {"name": "Em", "fingering": "022000", "fingers": {"1": 1, "2": 2}, "barres": []},
+    {"name": "D7", "fingering": "xx0212", "fingers": {"3": 2, "4": 1, "5": 3}, "barres": []}
+  ],
+  "sections": [
+    {"title": "Verse",
+     "lines": [
+       {"chords": "G                    C                     G", "lyric": "(your lyric line one — chords sit above the syllable they land on)"},
+       {"chords": "Am                                        D7", "lyric": "(your lyric line two)"},
+       {"chords": "G                    C                     G", "lyric": "(your lyric line three)"},
+       {"chords": "Am                   D                     G", "lyric": "(your lyric line four — resolves home to G)"}
+     ]},
+    {"title": "Chorus",
+     "lines": [
+       {"chords": "C                    G                     Em", "lyric": "(chorus line one)"},
+       {"chords": "Am                                        D", "lyric": "(chorus line two)"},
+       {"note": "Strumming: steady eighth-note down-up throughout; accent beats 2 and 4."}
+     ]},
+    {"title": "Notes",
+     "lines": [
+       {"note": "Structure: Intro (verse progression x1) -> Verse x2 -> Chorus -> Verse -> Chorus x2."},
+       {"note": "Replace the bracketed cues with the real lyrics, keeping chord columns aligned in a monospace editor."}
+     ]}
+  ]
+}
